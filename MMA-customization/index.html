@@ -141,10 +141,11 @@
     }
     .result-list-view {
       position: absolute;
-      top: 70px;
+      top: 10px;
       left: 50%;
       transform: translateX(-50%);
-      width: 300px;
+      height: calc(100% - 20px);
+      width: auto;
       display: none;
       z-index: 2;
     }
@@ -531,10 +532,10 @@
     resultViewMode.addEventListener("change", () => {
       const mode = resultViewMode.value;
       if (mode === "list") {
-        resultHeadingImg.style.display = "block";
+        resultHeadingImg.style.display = "none";
         resultListViewImg.style.display = "block";
         resultSummaryViewImg.style.display = "none";
-        resultsButtons.style.display = "flex";
+        resultsButtons.style.display = "none";
         resultWebViewImg.style.display = "none";
       } else if (mode === "summary") {
         resultHeadingImg.style.display = "block";
@@ -562,10 +563,10 @@
       shareBtn.style.display = hideShareToggle.checked ? "none" : "inline-block";
     });    // Initialize default states on page load
     window.addEventListener("DOMContentLoaded", () => {
-      resultHeadingImg.style.display = "block";
+      resultHeadingImg.style.display = "none";
       resultListViewImg.style.display = "block";
       resultSummaryViewImg.style.display = "none";
-      resultsButtons.style.display = "flex";
+      resultsButtons.style.display = "none";
       resultWebViewImg.style.display = "none";
     });
 </script>
